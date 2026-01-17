@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Music</title>
+</head>
+<body style="text-align:center; padding-top:50px; font-family:Arial, sans-serif;">
+
+<h1>Happy Birthday Muzi! 🎉</h1>
+
+<!-- Audio element -->
+<audio id="bday-music">
+    <source src="images/bday-music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Button to play music -->
+<button onclick="document.getElementById('bday-music').play();" 
+        style="padding:15px 30px; font-size:1.2em; cursor:pointer;">
+    Play Music 🎶
+</button>
+
+</body>
+</html>

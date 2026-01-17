@@ -1,0 +1,112 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Muzi 🎂</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #ffeef6);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 60px;
+      font-size: 48px;
+      color: #ff4d88;
+      text-shadow: 2px 2px white;
+    }
+
+    h2 {
+      color: #ff7aa2;
+      font-weight: normal;
+    }
+
+    .btn {
+      margin-top: 40px;
+      padding: 15px 30px;
+      font-size: 18px;
+      background: #ff6fa5;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+
+    .btn:hover {
+      background: #ff4d88;
+    }
+
+    /* Balloons */
+    .balloon {
+      position: absolute;
+      bottom: -100px;
+      width: 60px;
+      height: 80px;
+      background: pink;
+      border-radius: 50%;
+      animation: float 8s infinite;
+}
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      width: 2px;
+      height: 40px;
+      background: #999;
+      top: 80px;
+      left: 50%;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-120vh); }
+    }
+
+    .cake {
+      font-size: 80px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎉 Happy Birthday Muzi 🎉</h1>
+  <h2>6 February 2026</h2>
+
+  <div class="cake">🎂</div>
+
+  <button class="btn" onclick="location.href='page2.html'">
+    Click to open surprise 💝
+  </button>
+<!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-delay:0s;"></div>
+  <div class="balloon" style="left:30%; animation-delay:2s;"></div>
+  <div class="balloon" style="left:50%; animation-delay:4s;"></div>
+  <div class="balloon" style="left:70%; animation-delay:1s;"></div>
+  <div class="balloon" style="left:90%; animation-delay:3s;"></div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
